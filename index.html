@@ -1,0 +1,238 @@
+<script src="script.js" defer></script>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТехноСервис</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <nav class="header__nav">
+                <a href="#" class="header__logo">ТехноСервис</a>
+                <ul class="header__list">
+                    <li><a href="#services" class="header__list-link">Услуги</a></li>
+                    <li><a href="#advantages" class="header__list-link">Преимущества</a></li>
+                    <li><a href="#calculator" class="header__list-link">Расчёт стоимости</a></li>
+                    <li><a href="#contacts" class="header__list-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero__container">
+            <div class="hero__content">
+                <span class="hero__subtitle">Компьютерная мастерская</span>
+                <h1 class="hero__title">Поможем вашему компьютеру работать быстрее</h1>
+                <p class="hero__desc">Диагностика, обслуживание и настройка компьютеров и ноутбуков.</p>
+                <div class="hero__buttons">
+                    <a href="#services" class="hero__button hero__button--red">Выбрать услугу</a>
+                    <a href="#calculator" class="hero__button hero__button--outline">Рассчитать стоимость</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="services__container">
+            <span class="section-subtitle">Наши услуги</span>
+            <h2 class="section-title">Каталог услуг</h2>
+            <p class="services__desc">Выберите нужную услугу, чтобы добавить её в предварительный расчёт.</p>
+
+            <div class="services__filters">
+                <button type="button" class="filter-btn active" data-category="all">Все услуги</button>
+                <button type="button" class="filter-btn" data-category="diagnostics">Диагностика</button>
+                <button type="button" class="filter-btn" data-category="maintenance">Обслуживание</button>
+                <button type="button" class="filter-btn" data-category="setup">Настройка</button>
+            </div>
+
+            <p class="services__count">Показано услуг: <span id="visible-count">6</span> из 6</p>
+
+            <div class="services__grid">
+                
+                <div class="service-card" data-category="diagnostics">
+                    <span class="service-card__badge">Диагностика</span>
+                    <h3 class="service-card__title">Диагностика компьютера</h3>
+                    <p class="service-card__text">Проверка основных компонентов и выявление неисправностей.</p>
+                    <div class="service-card__bottom">
+                        <div class="service-card__price">500 ₽</div>
+                        <button type="button" class="service-card__btn">Выбрать</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="diagnostics">
+                    <span class="service-card__badge">Диагностика</span>
+                    <h3 class="service-card__title">Диагностика ноутбука</h3>
+                    <p class="service-card__text">Проверка состояния ноутбука и поиск причин неполадок.</p>
+                    <div class="service-card__bottom">
+                        <div class="service-card__price">700 ₽</div>
+                        <button type="button" class="service-card__btn">Выбрать</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="maintenance">
+                    <span class="service-card__badge">Обслуживание</span>
+                    <h3 class="service-card__title">Чистка системного блока</h3>
+                    <p class="service-card__text">Профилактическое обслуживание системного блока.</p>
+                    <div class="service-card__bottom">
+                        <div class="service-card__price">1 200 ₽</div>
+                        <button type="button" class="service-card__btn">Выбрать</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="maintenance">
+                    <span class="service-card__badge">Обслуживание</span>
+                    <h3 class="service-card__title">Замена термопасты</h3>
+                    <p class="service-card__text">Обслуживание системы охлаждения устройства.</p>
+                    <div class="service-card__bottom">
+                        <div class="service-card__price">800 ₽</div>
+                        <button type="button" class="service-card__btn">Выбрать</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="setup">
+                    <span class="service-card__badge">Настройка</span>
+                    <h3 class="service-card__title">Установка операционной системы</h3>
+                    <p class="service-card__text">Установка и базовая настройка операционной системы.</p>
+                    <div class="service-card__bottom">
+                        <div class="service-card__price">1 500 ₽</div>
+                        <button type="button" class="service-card__btn">Выбрать</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="setup">
+                    <span class="service-card__badge">Настройка</span>
+                    <h3 class="service-card__title">Настройка Wi-Fi</h3>
+                    <p class="service-card__text">Подключение и настройка беспроводной сети.</p>
+                    <div class="service-card__bottom">
+                        <div class="service-card__price">900 ₽</div>
+                        <button type="button" class="service-card__btn">Выбрать</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+        <div class="advantages__container">
+            <span class="section-subtitle">Почему выбирают нас</span>
+            <h2 class="section-title">Преимущества мастерской</h2>
+
+            <div class="advantages__grid">
+                <div class="advantage-card">
+                    <span class="advantage-card__num">01</span>
+                    <h3 class="advantage-card__title">Стоимость известна заранее</h3>
+                    <p class="advantage-card__text">Предварительно рассчитываем стоимость выбранной услуги.</p>
+                </div>
+
+                <div class="advantage-card">
+                    <span class="advantage-card__num">02</span>
+                    <h3 class="advantage-card__title">Согласование дополнительных работ</h3>
+                    <p class="advantage-card__text">Дополнительные работы выполняются после согласования.</p>
+                </div>
+
+                <div class="advantage-card">
+                    <span class="advantage-card__num">03</span>
+                    <h3 class="advantage-card__title">Объясняем результат понятным языком</h3>
+                    <p class="advantage-card__text">Рассказываем, что было сделано и на что обратить внимание.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+       <section class="calculator" id="calculator">
+        <div class="calculator__container">
+            <div class="calculator__info">
+                <span class="section-subtitle">Быстрый расчёт</span>
+                <h2 class="section-title">Рассчитайте стоимость</h2>
+                <p class="calculator__desc">
+                    Укажите данные, выберите услугу и количество устройств. Срочное выполнение увеличивает стоимость на 30%.
+                </p>
+                <div class="calculator__note">
+                    Это учебная форма: заявка не отправляется сотрудникам мастерской.
+                </div>
+            </div>
+
+            <div class="calculator__card">
+                <form id="calc-form">
+                    <div class="form-group">
+                        <label for="client-name">Имя клиента</label>
+                        <input type="text" id="client-name" placeholder="Например: Анна">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service-select">Услуга</label>
+                        <select id="service-select">
+                            <option value="" data-price="0" selected>Выберите услугу</option>
+                            <option value="Диагностика компьютера" data-price="500">Диагностика компьютера — 500 ₽</option>
+                            <option value="Диагностика ноутбука" data-price="700">Диагностика ноутбука — 700 ₽</option>
+                            <option value="Чистка системного блока" data-price="1200">Чистка системного блока — 1 200 ₽</option>
+                            <option value="Замена термопасты" data-price="800">Замена термопасты — 800 ₽</option>
+                            <option value="Установка операционной системы" data-price="1500">Установка операционной системы — 1 500 ₽</option>
+                            <option value="Настройка Wi-Fi" data-price="900">Настройка Wi-Fi — 900 ₽</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="device-count">Количество устройств</label>
+                        <input type="number" id="device-count" value="1" min="1" max="20">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="urgent-order">
+                            <span>Срочное выполнение (+30%)</span>
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-comment">Комментарий <span class="label-hint">(необязательно, до 200 символов)</span></label>
+                        <textarea id="order-comment" rows="3" maxlength="200" placeholder="Опишите задачу"></textarea>
+                        <div class="char-counter"><span id="char-count">0</span> / 200</div>
+                    </div>
+
+                    <div class="calculator__result" id="calc-result">
+                        Итоговая стоимость: <strong style="color: #EF4444; font-size: 18px;">0 ₽</strong>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</body>
+    <footer class="footer" id="contacts">
+        <div class="footer__container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">ТехноСервис</a>
+                    <p class="footer__desc">Компьютерная мастерская</p>
+                </div>
+
+                <div class="footer__contacts">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__list">
+                        <li>Адрес: г. Учебный, ул. Центральная, 10</li>
+                        <li>Телефон: <a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+                        <li>Время работы: пн–сб, 09:00–18:00</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>ТехноСервис. Учебный проект.</p>
+            </div>
+        </div>
+    </footer>
+
+</html>
