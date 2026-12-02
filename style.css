@@ -563,3 +563,88 @@ a {
     font-size: 13px;
     color: var(--text-gray);
 }
+/* --- Адаптив для планшетов (до 900px) --- */
+@media (max-width: 900px) {
+    .services__grid,
+    .advantages__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .calculator__container,
+    .footer__top {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .hero__title {
+        font-size: 40px;
+    }
+}
+
+/* --- Адаптив для телефонов (до 600px) --- */
+@media (max-width: 600px) {
+    body {
+        padding-top: 105px;
+    }
+
+    .header {
+        padding-block: 14px;
+    }
+
+    .header__nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header__list {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header__list-link {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding-block: 45px 60px;
+    }
+
+    .hero__title {
+        font-size: 32px;
+        letter-spacing: -1px;
+    }
+
+    .hero__buttons {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .hero__button {
+        width: 100%;
+    }
+
+    .services,
+    .calculator {
+        padding-block: 50px;
+    }
+
+    .advantages {
+        padding-block: 40px 60px;
+    }
+
+    .services__title,
+    .section-title {
+        font-size: 28px;
+    }
+
+    .services__grid,
+    .advantages__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .calculator__card {
+        padding: 22px 18px;
+    }
+}
